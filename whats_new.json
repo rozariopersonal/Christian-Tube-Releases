@@ -1,0 +1,58 @@
+{
+  "releases": [
+    {
+      "version": "2.0.0",
+      "showOnUpdate": true,
+      "items": [
+        {
+          "id": "v2-0-0-bible-reader",
+          "title": "Redesigned Bible Reader",
+          "badge": "new",
+          "important": true,
+          "summary": "Read scripture with clean drop-cap chapters, dotted verse selection, and quick study actions.",
+          "detail": "Enjoy a distraction-free reading experience with crisp typography and smooth chapter navigation.\n\nTap any verse to highlight, add a personal note, or open a study guide right from the bottom action sheet.",
+          "action": {
+            "label": "Open Bible",
+            "route": "/bible"
+          }
+        },
+        {
+          "id": "v2-0-0-ask-ai",
+          "title": "Ask AI Study Companion",
+          "badge": "new",
+          "important": true,
+          "summary": "Explore deeper meaning with Ask AI on Bible verses, video sermons, and Sermon Moments.",
+          "detail": "Have a question about a passage or sermon? Tap **Ask AI** while reading the Bible, watching a video, or browsing Sermon Moments.\n\nYour selected verse, chapter context, or sermon topic is included automatically so you get relevant answers in your preferred language.",
+          "action": {
+            "label": "Explore Feed",
+            "route": "/feed"
+          }
+        },
+        {
+          "id": "v2-0-0-sermon-moments",
+          "title": "Sermon Moments Search",
+          "badge": "new",
+          "important": true,
+          "summary": "Find exact sermon clips by topic or question and jump straight to the moment it was preached.",
+          "detail": "Search across sermon transcripts to discover key moments that speak to your question.\n\nEach result shows the matching quote and lets you jump directly to that timestamp or ask AI for more context.",
+          "action": {
+            "label": "Search Sermons",
+            "route": "/search"
+          }
+        },
+        {
+          "id": "v2-0-0-audio-library",
+          "title": "Audio Series & Library",
+          "badge": "improved",
+          "important": false,
+          "summary": "Browse audio series, books, articles, and songs with smoother playback and cleaner layouts.",
+          "detail": "Discover sermon audio series alongside books, articles, and worship songs in one organized library.\n\nEnjoy faster browsing and a cleaner reading and listening experience across phones, tablets, and web.",
+          "action": {
+            "label": "Open Library",
+            "route": "/library"
+          }
+        }
+      ]
+    }
+  ]
+}
