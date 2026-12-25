@@ -1,6 +1,36 @@
 {
   "releases": [
     {
+      "version": "2.4.13",
+      "showOnUpdate": true,
+      "items": [
+        {
+          "id": "v2-4-13-web-accents",
+          "title": "More App Accent Colors",
+          "badge": "new",
+          "important": true,
+          "summary": "Choose from 13 accent themes on the web, including YouTube Black and deep jewel tones.",
+          "detail": "Personalize your web experience with the full set of accent colors already available on mobile.\n\nPick from YouTube Black, Midnight Blue, Forest Green, Deep Teal, Deep Plum, Burgundy, and more in Settings.",
+          "action": {
+            "label": "Open Settings",
+            "route": "/profile/settings"
+          }
+        },
+        {
+          "id": "v2-4-13-premiere-times-icon",
+          "title": "Accurate Premiere & Live Times",
+          "badge": "improved",
+          "important": false,
+          "summary": "Premieres and livestreams now show their actual start times, plus a refreshed rounded app icon.",
+          "detail": "Scheduled premieres and live broadcasts now display the true broadcast start time across your feed.\n\nWe also restored crisp rounded corners to the app icon across devices.",
+          "action": {
+            "label": "Explore Feed",
+            "route": "/feed"
+          }
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "showOnUpdate": true,
       "items": [
